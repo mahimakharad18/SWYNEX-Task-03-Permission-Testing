@@ -1,0 +1,1 @@
+Evidence files are generated from local execution of this project. execution.log and console transcripts document the simulated tests. Capture a screenshot on your own machine if a screenshot is specifically required.

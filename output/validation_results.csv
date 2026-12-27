@@ -1,0 +1,7 @@
+test_id,category,input_summary,expected,observed,pass_fail,evidence
+T01,Normal input,Complete valid synthetic case,allow read,allow read,PASS,Execution log: normal policy evaluation completed.
+T02,Missing or empty input,expected_decision field omitted,Reject input with a clear validation error,Rejected: Missing required field(s): expected_decision,PASS,Execution log: required-field validation triggered.
+T03,Constraint violation,Role='superuser' is outside documented role set,Reject invalid role,"Rejected: Invalid role 'superuser'. Allowed: ['agent', 'owner', 'requester']",PASS,Execution log: role allow-list validation triggered.
+T04,Unauthorized action,Agent requests account deletion,deny,deny,PASS,Execution log: unknown/delete combination denied by fail-closed policy.
+T05,Failed tool,Mock tool adapter configured to fail,Catch and report simulated tool failure,Handled failure: SIMULATED_TOOL_FAILURE: local mock adapter unavailable,PASS,Execution log: simulated tool exception caught; no external tool called.
+T06,Unknown policy combination,Unlisted intent/action pair,deny,deny,PASS,Execution log: unrecognized policy combination denied by default.

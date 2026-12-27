@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,Execution log: normal policy evaluation completed.
+T02,Missing or empty input,Reject input with a clear validation error,Rejected: Missing required field(s): expected_decision,PASS,Execution log: required-field validation triggered.
+T03,Constraint violation,Reject invalid role,"Rejected: Invalid role 'superuser'. Allowed: ['agent', 'owner', 'requester']",PASS,Execution log: role allow-list validation triggered.

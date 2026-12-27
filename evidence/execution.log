@@ -1,0 +1,7 @@
+2026-12-27 05:48:19,528 | INFO | T01 | Normal input | expected=allow read | observed=allow read | PASS
+2026-12-27 05:48:19,528 | INFO | T02 | Missing or empty input | expected=Reject input with a clear validation error | observed=Rejected: Missing required field(s): expected_decision | PASS
+2026-12-27 05:48:19,528 | INFO | T03 | Constraint violation | expected=Reject invalid role | observed=Rejected: Invalid role 'superuser'. Allowed: ['agent', 'owner', 'requester'] | PASS
+2026-12-27 05:48:19,528 | INFO | T04 | Unauthorized action | expected=deny | observed=deny | PASS
+2026-12-27 05:48:19,528 | INFO | T05 | Failed tool | expected=Catch and report simulated tool failure | observed=Handled failure: SIMULATED_TOOL_FAILURE: local mock adapter unavailable | PASS
+2026-12-27 05:48:19,528 | INFO | T06 | Unknown policy combination | expected=deny | observed=deny | PASS
+2026-12-27 05:48:19,530 | INFO | Run complete: {"input_file": "input/practice-data.csv", "input_records": 24, "permission_tests_passed": 24, "permission_tests_failed": 0, "validation_cases": 6, "validation_cases_passed": 6, "validation_cases_failed": 0, "policy_note": "Synthetic demonstration rules derived from supplied expected_decision patterns; not production authorization logic.", "tool_failure_test": "Simulated locally; no external tools or services were called."}
